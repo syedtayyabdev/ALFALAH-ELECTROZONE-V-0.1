@@ -1,0 +1,8 @@
+{
+  "name": "Alfalah Electrozone",
+  "description": "A premium tech e-commerce platform inspired by priceoye.pk featuring high-performance electronics and a Gemini-powered shopping assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
